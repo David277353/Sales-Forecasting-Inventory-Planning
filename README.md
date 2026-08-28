@@ -85,6 +85,12 @@ Re-model at the true 2-day cadence and compare; backtest recursive forecasts by 
  
 ---
  
-*Author: Khoa Tran· Toronto, ON*
-LinkedIn: www.linkedin.com/in/khoatran-da
-Email: ktran4618@gmail.com
+## 👤 Author
+
+**Khoa (David) Tran**
+Data Analyst | SQL · BigQuery · Power BI · Python 
+[LinkedIn](https://www.linkedin.com/in/khoatran-da) · [GitHub](https://github.com/David277353)
+
+---
+
+*Feedback welcome — feel free to open an issue or reach out directly.*
